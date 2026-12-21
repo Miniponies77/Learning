@@ -1,7 +1,7 @@
 # Review Paper dan GitHub: Benchmark & Resources IndoNLU
 
 **Nama:** Aldika Herold Saki  
-**NPM:** (isi NPM Anda)  
+**NPM:** 1052600003  
 **Mata kuliah:** Implementasi AI – Pertemuan 11
 
 ---
